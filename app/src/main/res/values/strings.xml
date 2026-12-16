@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">UD8cp00HRM</string>
+    <string name="buscar">Buscar libro...</string>
+    <string name="libro">Libro</string>
+    <string name="color" />
+    <string name="autor">Autor: %1$s</string>
+    <string name="añopublicacion">Año de publicación: %1$s</string>
+    <string name="genero">Género: %1$s</string>
+    <string name="isbn">ISBN: %1$s</string>
+    <string name="sinopsis">Sinopsis: %1$s</string>
+    <string name="volver">Volver</string>
+    <string name="titulo">Título</string>
+    <string name="eliminar_libro">Eliminar libro</string>
+    <string name="modificar_titulo">Modificar título</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="guardar">Guardar</string>
+    <string name="confirmar_eliminacion">¿Eliminar \"%1$s\" de la lista?</string>
+    <string name="libro_eliminado">Libro eliminado (solo en esta sesión): %1$s</string>
+    <string name="titulo_vacio">El título no puede estar vacío</string>
+    <string name="titulo_modificado">Título modificado (solo en esta sesión)</string>
+    <string name="lista_actualizada">Lista actualizada</string>
+    <string name="add_libro_titulo" />
+    <string name="add_libro_autor" />
+    <string name="add_libro_genero" />
+    <string name="add_libro_isbn" />
+    <string name="add_libro_sinopsis" />
+    <string name="add_libro_fechapublicacion" />
+</resources>
